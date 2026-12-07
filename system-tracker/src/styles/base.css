@@ -1,0 +1,25 @@
+:root{
+  --bg:#f3f1f4; --card:#fff; --text:#16141a; --muted:#6c6874; --line:#e4e0e8;
+  --primary:#7a4a9a; --primary-d:#623a7d; --ink:#0b0b10; --danger:#b91c1c;
+  --live:#15803d; --live-bg:#dcfce7; --prog:#b45309; --prog-bg:#fef3c7;
+  --demo:#1d4ed8; --demo-bg:#dbeafe; --arch:#475569; --arch-bg:#e2e8f0;
+  --radius:14px;
+  --mono:ui-monospace,"IBM Plex Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.hidden{display:none!important}
+a{color:var(--primary)}
+.muted{color:var(--muted)}
+.error{color:var(--danger);min-height:1.2em;margin:.25rem 0;font-size:.9rem}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;color:var(--muted);display:flex;align-items:center;gap:.5rem;margin:.6rem 0 1rem}
+.dot{width:9px;height:9px;border-radius:50%;background:#7fe0b4;box-shadow:0 0 8px #7fe0b4}
+
+/* brand wordmark */
+.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none;color:var(--ink)}
+.brand .wm{font-weight:800;font-size:1.35rem;letter-spacing:-.04em}
+.brand .wm i{color:var(--primary);font-style:normal}
+.brand small{font-family:var(--mono);font-size:.62rem;letter-spacing:.3em;color:var(--muted);margin-top:.2rem}
+.brand-lg .wm{font-size:2rem}
+.brand-lg small{font-size:.75rem}
